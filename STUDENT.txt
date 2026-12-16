@@ -1,0 +1,5 @@
+Admission No,Name,Percentage
+501,Ayush,90%
+502,Krishnanjali,70%
+503,Prabhav,80%
+504,Nishtha,60%

@@ -1,0 +1,7 @@
+Code,Name,Country,Total Runs
+1,Smiti,India,10880
+2,Suzie,NZL,10740
+3,Charlotte,ENG,10273
+4,Stafanie,WI,10007
+5,Alyssa,AUS,3777
+6,Mithali Raj,IND,10868
